@@ -81,7 +81,7 @@ class BaseAgent(ABC):
 
         # Log to CloudWatch
         mock_cloudwatch.put_log_event(
-            "/enterprise-brain/agents",
+            "/zaptoz-flux/agents",
             f"{self.name} completed: risk_score={decision['risk_score']} confidence={confidence_score}",
             level="INFO",
             agent=self.name,

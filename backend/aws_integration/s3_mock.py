@@ -13,8 +13,8 @@ class MockS3:
 
     def __init__(self):
         self._buckets: Dict[str, Dict[str, Any]] = {}
-        self._ensure_bucket("enterprise-brain-events")
-        self._ensure_bucket("enterprise-brain-reports")
+        self._ensure_bucket("zaptoz-flux-events")
+        self._ensure_bucket("zaptoz-flux-reports")
 
     def _ensure_bucket(self, name: str):
         if name not in self._buckets:

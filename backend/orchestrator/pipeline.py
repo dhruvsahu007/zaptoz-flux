@@ -89,7 +89,7 @@ async def run_crisis_simulation(ws_broadcast=None) -> Dict[str, Any]:
 
     # Store events in S3
     mock_s3.put_object(
-        "enterprise-brain-events",
+        "zaptoz-flux-events",
         f"crisis/{simulation_id}/events.json",
         all_events,
     )
@@ -287,7 +287,7 @@ async def run_crisis_simulation(ws_broadcast=None) -> Dict[str, Any]:
 
     # Store report in S3
     mock_s3.put_object(
-        "enterprise-brain-reports",
+        "zaptoz-flux-reports",
         f"crisis/{simulation_id}/report.json",
         result,
     )

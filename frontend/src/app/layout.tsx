@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-    title: 'Enterprise Brain — AI Control Tower',
+    title: 'Zaptoz Flux — AI Control Tower',
     description: 'Unified enterprise intelligence system with AI-powered agent orchestration, governance enforcement, and real-time decision streaming.',
 };
 

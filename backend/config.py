@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     bedrock_enabled: bool = True
     
     # App
-    app_name: str = "Enterprise Brain - AI Control Tower"
+    app_name: str = "Zaptoz Flux - AI Control Tower"
     debug: bool = False
     cors_origins: str = "http://localhost:3000,http://localhost:3001"
     

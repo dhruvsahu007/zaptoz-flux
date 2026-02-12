@@ -13,9 +13,9 @@ class MockCloudWatch:
     def __init__(self):
         self._log_groups: Dict[str, List[Dict]] = {}
         self._metrics: Dict[str, List[Dict]] = {}
-        self._ensure_group("/enterprise-brain/agents")
-        self._ensure_group("/enterprise-brain/governance")
-        self._ensure_group("/enterprise-brain/events")
+        self._ensure_group("/zaptoz-flux/agents")
+        self._ensure_group("/zaptoz-flux/governance")
+        self._ensure_group("/zaptoz-flux/events")
 
     def _ensure_group(self, group: str):
         if group not in self._log_groups:

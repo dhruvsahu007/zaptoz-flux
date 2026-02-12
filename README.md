@@ -1,4 +1,4 @@
-# Enterprise Brain — AI Control Tower
+# Zaptoz Flux — AI Control Tower
 
 A demo-ready enterprise intelligence simulation that ingests synthetic retail, finance, and CRM events, runs specialized AI agents via AWS Bedrock, enforces governance policies, and streams real-time decisions to a dark-themed dashboard.
 

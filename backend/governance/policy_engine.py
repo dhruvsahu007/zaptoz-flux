@@ -175,7 +175,7 @@ class GovernanceEngine:
             "severity": violation.severity,
         })
         mock_cloudwatch.put_log_event(
-            "/enterprise-brain/governance",
+            "/zaptoz-flux/governance",
             f"VIOLATION: {violation.policy} — {violation.description}",
             level="WARNING",
             policy=violation.policy,

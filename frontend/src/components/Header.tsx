@@ -23,9 +23,9 @@ export default function Header({ isConnected, isSimulating }: HeaderProps) {
                     </div>
                     <div>
                         <h1 className="text-lg font-bold text-white tracking-tight">
-                            Enterprise Brain
+                            Zaptoz Flux
                         </h1>
-                        <p className="text-xs text-gray-500 font-mono">AI CONTROL TOWER v1.0</p>
+                        <p className="text-xs text-gray-500 font-mono">AI CONTROL TOWER</p>
                         <p className="text-[10px] text-gray-600/60 font-light tracking-widest uppercase mt-0.5">
                             Event-Driven Autonomous Orchestration Layer
                         </p>

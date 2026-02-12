@@ -1,4 +1,4 @@
-"""Enterprise Brain — AI Control Tower Backend."""
+"""Zaptoz Flux — AI Control Tower Backend."""
 
 import asyncio
 import json
@@ -213,7 +213,7 @@ async def websocket_endpoint(websocket: WebSocket):
         # Send initial state
         await ws_manager.send_personal(websocket, {
             "type": "CONNECTED",
-            "message": "Connected to Enterprise Brain",
+            "message": "Connected to Zaptoz Flux",
             "knowledge_graph": knowledge_graph.get_summary(),
             "timestamp": datetime.now(timezone.utc).isoformat(),
         })
